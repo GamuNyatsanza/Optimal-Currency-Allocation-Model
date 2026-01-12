@@ -39,7 +39,7 @@ Git
 
 🚀 Installation
 1. Clone the repository
-bashgit clone https://github.com/GamuNyatsanza/OptimalCurrencyAllocation.git
+bashgit clone https://github.com/GamuNyatsanza/Optimal-Currency-Allocation-Model.git
 cd currency-portfolio-app
 2. Install dependencies
 bashpip install -r requirements.txt
@@ -120,7 +120,7 @@ Connect your GitHub repository
 Select streamlit_app.py as the main file
 Deploy!
 
-Live Demo: [your-app-url-here]
+Live Demo: [optimal-currency-allocation-model.streamlit.app]
 🔒 Security Note
 This application uses a simple authentication system for demonstration purposes. For production use, implement proper authentication with secure password hashing and user management.
 🤝 Contributing
